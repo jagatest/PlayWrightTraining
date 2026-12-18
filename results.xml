@@ -1,0 +1,60 @@
+<testsuites id="" name="" tests="2" failures="1" skipped="1" errors="0" time="21.663752">
+<testsuite name="features\features.feature.spec.js" timestamp="2026-11-26T04:45:37.844Z" hostname="chromium" tests="2" failures="1" skipped="1" time="18.997" errors="0">
+<testcase name="Test the browser actions › Click action" classname="features\features.feature.spec.js" time="18.997">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\features-features.feature--ecd9b-rowser-actions-Click-action-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\features-features.feature--ecd9b-rowser-actions-Click-action-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\features-features.feature--ecd9b-rowser-actions-Click-action-chromium\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(locator).not.toBeVisible() failed" type="expect.not.toBeVisible">
+<![CDATA[  [chromium] › features\features.feature.spec.js:14:7 › Test the browser actions › Click action @button › When I perform the click actions 
+
+    Error: expect(locator).not.toBeVisible() failed
+
+    Locator:  getByRole('button', { name: 'Click Me', exact: true })
+    Expected: not visible
+    Received: visible
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "soft not toBeVisible" getByRole('button', { name: 'Click Me', exact: true }) with timeout 5000ms
+      - waiting for getByRole('button', { name: 'Click Me', exact: true })
+        13 × locator resolved to <button id="lcWtG" type="button" class="btn btn-primary">Click Me</button>
+           - unexpected value "visible"
+
+
+       at ..\pages\buttons.ts:16
+
+      14 |     }
+      15 |    async WebClick(){
+    > 16 |     await expect.soft(this.clickMe).not.toBeVisible();
+         |                                         ^
+      17 |     await expect(this.clickMe).toBeEnabled();
+      18 |     await this.clickMe.waitFor({state:'visible'});
+      19 |     await this.page.waitForLoadState('load');
+        at Buttons.WebClick (D:\PlayWrightTraining\pages\buttons.ts:16:41)
+        at Object.<anonymous> (D:\PlayWrightTraining\steps\buttons-steps.ts:7:19)
+        at D:\PlayWrightTraining\.features-gen\features\features.feature.spec.js:16:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\features-features.feature--ecd9b-rowser-actions-Click-action-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\features-features.feature--ecd9b-rowser-actions-Click-action-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\features-features.feature--ecd9b-rowser-actions-Click-action-chromium\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="Test the browser actions › Handle Radio buttons" classname="features\features.feature.spec.js">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+</testsuites>
