@@ -24,6 +24,7 @@ constructor(page:Page){
     await this.rightClickMe.click({button:'right'});
     await this.rightClickMe.screenshot({path :'screenshots/button/rightclick.png'});
     await this.page.screenshot({path :'screenshots/button/buttons.png',fullPage:true});
+    //CICD Pipeline test
     
 }
 }
